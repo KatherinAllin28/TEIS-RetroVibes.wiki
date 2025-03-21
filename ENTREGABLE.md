@@ -52,3 +52,5 @@ Este proyecto busca fusionar la pasión por la música con la personalización, 
 
 # DIAGRAMA DE ARQUITECTURA
 
+![image](https://github.com/user-attachments/assets/28769989-e77f-47bd-aed4-19f17291df2b)
+
