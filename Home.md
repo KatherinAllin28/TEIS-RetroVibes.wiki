@@ -1,1 +1,11 @@
-Welcome to the TEIS-RetroVibes wiki!
+Será una tienda virtual en la cual los usuarios podrán crear una playlist completamente personalizada y posteriormente mandarla a quemar en un vinilo que recibirán en la puerta de su casa
+
+## Integrantes
+* **Manuela Caro **
+* **Dixon Calderón**
+* **Katherin Allin**
+
+## Páginas:
+* **Entregable: **
+* **Guía de estilo de programación:**
+* **Reglas de programación:**
