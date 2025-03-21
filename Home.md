@@ -1,11 +1,11 @@
 Será una tienda virtual en la cual los usuarios podrán crear una playlist completamente personalizada y posteriormente mandarla a quemar en un vinilo que recibirán en la puerta de su casa
 
 ## Integrantes
-* **Manuela Caro **
+* **Manuela Caro**
 * **Dixon Calderón**
 * **Katherin Allin**
 
 ## Páginas:
-* **Entregable: **
+* **Entregable:**
 * **Guía de estilo de programación:**
 * **Reglas de programación:**
