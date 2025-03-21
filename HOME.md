@@ -7,5 +7,5 @@ Será una tienda virtual en la cual los usuarios podrán crear una playlist comp
 
 ## Páginas:
 * **Entregable:** https://github.com/KatherinAllin28/TEIS-RetroVibes/wiki/ENTREGABLE
-* **Guía de estilo de programación:**
+* **Guía de estilo de programación:** https://github.com/KatherinAllin28/TEIS-RetroVibes/wiki/GU%C3%8DA-DE-ESTILO-DE-PROGRAMACI%C3%93N
 * **Reglas de programación:**
